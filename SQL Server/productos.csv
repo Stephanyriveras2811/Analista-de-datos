@@ -1,0 +1,76 @@
+producto_id,nombre_producto,categoria,precio
+1,Laptop TechPro 1,Tecnologia,1122.24
+2,Laptop Prime 2,Tecnologia,369.53
+3,Laptop TechPro 3,Tecnologia,574.22
+4,Laptop XGear 4,Tecnologia,501.43
+5,Laptop TechPro 5,Tecnologia,1319.8
+6,Monitor HomePlus 1,Tecnologia,380.22
+7,Monitor Prime 2,Tecnologia,633.98
+8,Monitor HomePlus 3,Tecnologia,763.08
+9,Monitor XGear 4,Tecnologia,1375.77
+10,Monitor Nova 5,Tecnologia,359.33
+11,Teclado TechPro 1,Tecnologia,594.39
+12,Teclado Prime 2,Tecnologia,367.42
+13,Teclado Prime 3,Tecnologia,1136.46
+14,Teclado XGear 4,Tecnologia,1444.62
+15,Teclado Prime 5,Tecnologia,1441.73
+16,Mouse TechPro 1,Tecnologia,297.45
+17,Mouse HomePlus 2,Tecnologia,307.39
+18,Mouse XGear 3,Tecnologia,1495.5
+19,Mouse TechPro 4,Tecnologia,169.55
+20,Mouse TechPro 5,Tecnologia,870.61
+21,Audifonos XGear 1,Tecnologia,690.86
+22,Audifonos Prime 2,Tecnologia,1465.95
+23,Audifonos TechPro 3,Tecnologia,631.85
+24,Audifonos HomePlus 4,Tecnologia,1033.05
+25,Audifonos Nova 5,Tecnologia,1416.76
+26,Silla HomePlus 1,Hogar,493.23
+27,Silla TechPro 2,Hogar,459.64
+28,Silla Prime 3,Hogar,291.84
+29,Silla XGear 4,Hogar,91.99
+30,Silla XGear 5,Hogar,329.19
+31,Escritorio Prime 1,Hogar,93.47
+32,Escritorio TechPro 2,Hogar,54.06
+33,Escritorio HomePlus 3,Hogar,247.22
+34,Escritorio XGear 4,Hogar,402.42
+35,Escritorio Nova 5,Hogar,58.54
+36,Lampara HomePlus 1,Hogar,445.61
+37,Lampara Prime 2,Hogar,199.39
+38,Lampara HomePlus 3,Hogar,216.58
+39,Lampara TechPro 4,Hogar,148.07
+40,Lampara Prime 5,Hogar,323.78
+41,Estante XGear 1,Hogar,417.12
+42,Estante Prime 2,Hogar,264.84
+43,Estante XGear 3,Hogar,97.77
+44,Estante TechPro 4,Hogar,394.6
+45,Estante XGear 5,Hogar,63.4
+46,Ventilador TechPro 1,Hogar,330.94
+47,Ventilador Nova 2,Hogar,453.17
+48,Ventilador HomePlus 3,Hogar,131.68
+49,Ventilador HomePlus 4,Hogar,227.97
+50,Ventilador TechPro 5,Hogar,344.37
+51,Cable USB Prime 1,Accesorios,91.92
+52,Cable USB XGear 2,Accesorios,136.49
+53,Cable USB TechPro 3,Accesorios,83.94
+54,Cable USB XGear 4,Accesorios,129.74
+55,Cable USB Prime 5,Accesorios,101.01
+56,Cargador Prime 1,Accesorios,69.13
+57,Cargador Prime 2,Accesorios,76.07
+58,Cargador Prime 3,Accesorios,136.28
+59,Cargador XGear 4,Accesorios,144.17
+60,Cargador Nova 5,Accesorios,22.99
+61,Mochila Nova 1,Accesorios,39.55
+62,Mochila Nova 2,Accesorios,142.63
+63,Mochila TechPro 3,Accesorios,98.33
+64,Mochila Prime 4,Accesorios,90.18
+65,Mochila TechPro 5,Accesorios,116.85
+66,Base Laptop Prime 1,Accesorios,59.13
+67,Base Laptop Nova 2,Accesorios,39.2
+68,Base Laptop TechPro 3,Accesorios,101.25
+69,Base Laptop HomePlus 4,Accesorios,36.5
+70,Base Laptop TechPro 5,Accesorios,137.4
+71,Hub USB Prime 1,Accesorios,31.85
+72,Hub USB Prime 2,Accesorios,124.47
+73,Hub USB Prime 3,Accesorios,60.99
+74,Hub USB HomePlus 4,Accesorios,79.16
+75,Hub USB Prime 5,Accesorios,140.57
